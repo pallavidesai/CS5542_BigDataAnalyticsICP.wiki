@@ -11,7 +11,20 @@
 
 ## Adam Optimiser
 ### Test Accuracy : 0.945
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP4/docs/Adam.PNG)
 
+## Adamgrad Optimiser 
+## Test Accuracy :  0.4355
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP4/docs/Adamgrad.PNG)
+
+## Adamgrad Optimiser 
+## Test Accuracy :  0.1038
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP4/docs/adamdelta.PNG)
+
+## Changing configuration of the CNN model
+
+## Using filter 128
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP4/docs/128.PNG)
 
 
 
