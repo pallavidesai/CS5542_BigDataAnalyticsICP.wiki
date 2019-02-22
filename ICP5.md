@@ -3,7 +3,7 @@
 
 ## Classification using CNN for Traffic data set.
 
-Class = 3 
+Number of classes = 3
 * signal
 * exit
 * walkway
