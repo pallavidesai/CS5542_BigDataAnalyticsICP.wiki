@@ -1,5 +1,12 @@
 # CS5542 Big Data Analytics and App In-class Exercise 8
 
+## Submitted by : Pallavi Desai
+## Class ID : 5
+
+
+***
+
+
 ## Perform dimensionality reduction using Deep Autoencoders and applying K-means clustering and visualize the groups
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP8/Documents/1.JPG)
