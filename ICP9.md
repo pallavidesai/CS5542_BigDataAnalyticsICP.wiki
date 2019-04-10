@@ -28,6 +28,20 @@
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP9/Document/plot5.JPG)
 
+### Try experimenting with different hyper-parameters
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP9/Document/hyper.JPG)
+
+### Change the network structure
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP9/Document/1.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP9/Document/2.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP9/Document/3.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP9/Document/4.JPG)
+
 
 
 
